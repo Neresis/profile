@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;700&family=Poppins:wght@300;400;500;700");
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
+
+body {
+  color: #3d3162;
+  background-color: #FFFAF0;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 400;
+  font-size: 20;
+  line-height: 1;
+}
+
+h1,h2 {
+  color: 28396C;
+  font-family: "Chivo", sans-serif;
+    line-height: 1,5;
+
+}
+a {
+    color:468432;
+    text-decoration: none;
+    transition: 0.3s;
+    line-height: 2;
+
+}
+.image-circle {
+  border-radius: 100px;
+}
+.shadowed {
+  box-shadow: 5px 5px 3px black;
+}
+
+a:hover {
+  font-weight: bold;
+}
+
+#lewagonlink {
+  color: #C44545;
+}
+
+.container{
+  width: 500px;
+  margin: 0 auto;
+}
+
+.card{
+  border: 1px solid black;
+  border-color: black;
+  border-width: 1px;
+  border-radius: 10px;
+  padding: 40px;
+  margin: 30px;
+  box-shadow: 1px 1px 1px grey;
+  text-align: center;
+}
+ul{
+    text-align: left;
+    display: inline;
+    padding-right: 40px;
+}
